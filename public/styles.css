@@ -354,7 +354,3 @@ footer a:hover{color:#eed5a6}
  .third-cover-author{font-size:11px}
  .third-cover-caption{font-size:9px}
 }
-
-/* Square cover for «Не моє тіло». Keep portrait covers unchanged. */
-.book-feature.body-novel-feature .feature-cover-link,
-.body-novel-page .novel-cover-frame{aspect-ratio:1}
