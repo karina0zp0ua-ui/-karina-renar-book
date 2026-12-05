@@ -375,3 +375,20 @@ footer a:hover{color:#eed5a6}
 @media (max-width:720px){.book-launch-cover{flex:none;width:min(54vw,180px)}}
 .ruh-cover-frame{aspect-ratio:1/1;transform:none}
 .ruh-cover-frame .novel-cover-image{object-fit:contain}
+
+/* Memoir collection */
+.memoir-hero-link{margin-top:15px;gap:12px;padding:12px 16px}
+.memoir-hub{padding:clamp(125px,15vw,190px) var(--pad) clamp(55px,9vw,100px);max-width:1450px;margin:auto}
+.memoir-hub h1{font-size:clamp(32px,6vw,74px);line-height:1.07;margin:12px 0 20px}
+.memoir-hub-intro{max-width:66ch;line-height:1.65;margin:0 0 30px}
+.memoir-hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,34px)}
+.memoir-hub-card{display:flex;flex-direction:column;gap:20px;padding:clamp(18px,3vw,30px);background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:0}
+.memoir-hub-cover{display:grid;place-items:center;min-height:180px;background:var(--cream);padding:16px;border-radius:4px}
+.memoir-hub-cover img{display:block;width:auto;height:auto;max-height:240px;max-width:100%;object-fit:contain;box-shadow:0 8px 20px rgba(41,55,53,.17)}
+.memoir-hub-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.memoir-hub-card h2{font-size:clamp(20px,3vw,32px);line-height:1.2;margin:0}
+.memoir-hub-card p{line-height:1.6;margin:10px 0 20px}
+.memoir-hub-actions{display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin-top:auto}
+.memoir-hub-actions .button{gap:12px;padding:12px 14px}
+.memoir-hub-back{margin-top:24px}.memoir-hub-back a{text-decoration:underline}
+@media (max-width:680px){.memoir-hub-grid{grid-template-columns:1fr}}
