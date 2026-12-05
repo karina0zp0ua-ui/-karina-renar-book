@@ -369,15 +369,14 @@ footer a:hover{color:#eed5a6}
 .book-launch .book-launch-more:hover{background:var(--ink);color:var(--surface);border-color:var(--ink)}
 @media(max-width:720px){.book-launch-actions{max-width:100%;align-items:flex-start}}
 
-.book-launch-cover{flex:0 0 clamp(112px,16vw,196px);display:block}
+.book-launch-cover{flex:0 0 clamp(150px,21vw,270px);display:block}
 .book-launch-cover img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 24px rgba(41,55,53,.17)}
 @media (max-width:950px){.book-launch{flex-wrap:wrap}}
-@media (max-width:720px){.book-launch-cover{flex:none;width:min(54vw,180px)}}
-.ruh-cover-frame{aspect-ratio:1/1;transform:none}
+@media (max-width:720px){.book-launch-cover{flex:none;width:min(68vw,230px)}}
+.ruh-cover-frame{aspect-ratio:1055/1491;transform:none}
 .ruh-cover-frame .novel-cover-image{object-fit:contain}
 
 /* Memoir collection */
-.memoir-hero-link{margin-top:15px;gap:12px;padding:12px 16px}
 .memoir-hub{padding:clamp(125px,15vw,190px) var(--pad) clamp(55px,9vw,100px);max-width:1450px;margin:auto}
 .memoir-hub h1{font-size:clamp(32px,6vw,74px);line-height:1.07;margin:12px 0 20px}
 .memoir-hub-intro{max-width:66ch;line-height:1.65;margin:0 0 30px}
@@ -392,3 +391,5 @@ footer a:hover{color:#eed5a6}
 .memoir-hub-actions .button{gap:12px;padding:12px 14px}
 .memoir-hub-back{margin-top:24px}.memoir-hub-back a{text-decoration:underline}
 @media (max-width:680px){.memoir-hub-grid{grid-template-columns:1fr}}
+
+.memoir-hub-cover img[src$='ruh-u-bik-frontu-portrait.webp']{max-height:300px}
