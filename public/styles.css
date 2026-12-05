@@ -363,3 +363,15 @@ footer a:hover{color:#eed5a6}
 .book-launch p:not(.section-no){margin:0 0 8px;line-height:1.55}
 .book-launch .button{flex:none;gap:16px}
 @media(max-width:720px){.book-launch{align-items:flex-start;flex-direction:column}.book-launch .button{max-width:100%}}
+
+.book-launch-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;flex-shrink:0}
+.book-launch .book-launch-more{background:transparent;color:var(--ink)}
+.book-launch .book-launch-more:hover{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+@media(max-width:720px){.book-launch-actions{max-width:100%;align-items:flex-start}}
+
+.book-launch-cover{flex:0 0 clamp(112px,16vw,196px);display:block}
+.book-launch-cover img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 24px rgba(41,55,53,.17)}
+@media (max-width:950px){.book-launch{flex-wrap:wrap}}
+@media (max-width:720px){.book-launch-cover{flex:none;width:min(54vw,180px)}}
+.ruh-cover-frame{aspect-ratio:1/1;transform:none}
+.ruh-cover-frame .novel-cover-image{object-fit:contain}
