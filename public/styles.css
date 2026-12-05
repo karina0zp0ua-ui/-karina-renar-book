@@ -354,3 +354,12 @@ footer a:hover{color:#eed5a6}
  .third-cover-author{font-size:11px}
  .third-cover-caption{font-size:9px}
 }
+
+/* Featured new release */
+.book-launch{display:flex;align-items:center;justify-content:space-between;gap:clamp(22px,6vw,84px);padding:clamp(35px,6vw,75px) var(--pad);background:var(--sage);border-block:1px solid var(--line)}
+.book-launch-copy{max-width:680px}
+.book-launch .section-no{margin:0 0 10px;color:var(--blue)}
+.book-launch h2{margin:0 0 16px;font:500 clamp(26px,4vw,48px)/1.16 Unbounded,Manrope,sans-serif;letter-spacing:-.03em}
+.book-launch p:not(.section-no){margin:0 0 8px;line-height:1.55}
+.book-launch .button{flex:none;gap:16px}
+@media(max-width:720px){.book-launch{align-items:flex-start;flex-direction:column}.book-launch .button{max-width:100%}}
