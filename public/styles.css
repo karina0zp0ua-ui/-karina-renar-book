@@ -367,7 +367,12 @@ footer a:hover{color:#eed5a6}
 .book-launch-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px;flex-shrink:0}
 .book-launch .book-launch-more{background:transparent;color:var(--ink)}
 .book-launch .book-launch-more:hover{background:var(--ink);color:var(--surface);border-color:var(--ink)}
-@media(max-width:720px){.book-launch-actions{max-width:100%;align-items:flex-start}}
+@media(max-width:720px){
+ .book-launch-actions{align-self:stretch;min-width:0;gap:30px}
+ .book-launch-actions .button{width:100%;box-sizing:border-box;line-height:1.55;gap:20px;text-align:left}
+ .book-launch .book-launch-more{background:var(--ink);color:#fffaf1}
+ .book-launch .book-launch-more:hover{background:var(--rust,var(--ink));color:#fffaf1;border-color:var(--rust,var(--ink))}
+}
 
 .book-launch-cover{flex:0 0 clamp(150px,21vw,270px);display:block}
 .book-launch-cover img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 24px rgba(41,55,53,.17)}
